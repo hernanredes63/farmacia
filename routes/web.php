@@ -1,6 +1,9 @@
 <?php
 
 use App\Http\Controllers\CategoriaController;
+use App\Http\Controllers\MedicamentoController;
+
+
 use App\Http\Controllers\ProfileController;
 use Illuminate\Foundation\Application;
 use Illuminate\Support\Facades\Route;
@@ -27,6 +30,10 @@ Route::middleware('auth')->group(function () {
     //Rutas de la Farmacia
     Route::get('/categorias',[CategoriaController::class, 'index'])->name('categorias.index');
     Route::post('/categorias',[CategoriaController::class, 'store'])->name('categorias.store');
+
+    //Rutas de Medicamentos
+    Route::get('/medicamentos',[MedicamentoController::class, 'index'])->name('medicamentos.index');
+    Route::post('/medicamentos',[MedicamentosController::class, 'store'])->name('medicamentos.store');
 });
 
 require __DIR__.'/auth.php';
