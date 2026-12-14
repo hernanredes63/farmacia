@@ -39,6 +39,21 @@ const showingNavigationDropdown = ref(false);
                                 >
                                     Dashboard
                                 </NavLink>
+
+                                <Navlink
+                                    :href="route('categorias.index')"
+                                    :active="route().current('categorias.*')"
+                                >
+                                    Categorias
+                                </Navlink>
+
+                                <Navlink
+                                    :href="route('medicamentos.index')"
+                                    :active="route().current('medicamentos.*')"
+                                >
+                                    Medicamentos
+                                </Navlink>
+
                             </div>
                         </div>
 
@@ -145,6 +160,20 @@ const showingNavigationDropdown = ref(false);
                             :active="route().current('dashboard')"
                         >
                             Dashboard
+                        </ResponsiveNavLink>
+
+                        <ResponsiveNavLink
+                            :href="route('categorias.index')"
+                            :active="route().current('categorias.*')"
+                        >
+                            Categorias
+                        </ResponsiveNavLink>
+
+                        <ResponsiveNavLink
+                            :href="route('medicamentos.index')"
+                            :active="route().current('medicamentos.*')"
+                        >
+                            Medicamentos
                         </ResponsiveNavLink>
                     </div>
 
